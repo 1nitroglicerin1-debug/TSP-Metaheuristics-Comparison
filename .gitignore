@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*token*
+tmp_*.py
+*.docx
+~$*.docx
+build_docx.py
+DEFENSE_CHEATSHEET.md
+.project_memory.json
